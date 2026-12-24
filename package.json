@@ -1,7 +1,7 @@
 {
   "name": "sudobility-design",
   "private": true,
-  "version": "0.1.61",
+  "version": "0.1.62",
   "type": "module",
   "scripts": {
     "generate:cf-env": "curl -sL https://raw.githubusercontent.com/johnqh/workflows/main/scripts/generate-cloudflare-env.ts -o /tmp/generate-cloudflare-env.ts && bunx tsx /tmp/generate-cloudflare-env.ts",
@@ -35,7 +35,7 @@
     "@sudobility/di": "^1.5.91",
     "@sudobility/di_web": "^0.1.294",
     "@sudobility/seo_lib": "^0.0.53",
-    "@sudobility/types": "^1.11.2",
+    "@sudobility/types": "^1.11.3",
     "bs58": "~6.0.0",
     "class-variance-authority": "~0.7.1",
     "clsx": "~2.1.1",
